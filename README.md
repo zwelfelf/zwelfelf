@@ -30,8 +30,8 @@ Turning designs into working interfaces with HTML, CSS, Astro, Tailwind CSS, Rea
 
 ## Featured on GitHub
 
-**[sonic-north-connected-poc](https://github.com/zwelfelf/sonic-north-connected-poc)** · React · Storybook · Figma<br />
-A proof of concept connecting a design system, React components and Storybook, with Claude Code as the assistant between them. An automated design check compares a Figma snapshot with the rendered stories and fails on drift.<br />
+**[sonic-north-connected-poc](https://github.com/zwelfelf/sonic-north-connected-poc)** · Design-to-code validation<br />
+A proof of concept for keeping a design-system component true to its design. A saved Figma snapshot of the PlayerBar component is checked against the design tokens and the stories rendered in Storybook. `npm run design:check` passes when they match, and fails on drift, naming the property that changed. It also fails on any colour in the Figma frame that isn't bound to a design-system variable, and differences that are intended are recorded as accepted. The check reads a saved snapshot: it doesn't sync with Figma live or generate code. Built with React and Storybook, with Claude Code as the assistant between design and code.<br />
 Public Storybook: [sonic-north-storybook.pages.dev ↗](https://sonic-north-storybook.pages.dev)
 
 **[sonic-north-design-system](https://github.com/zwelfelf/sonic-north-design-system)** · Astro · Tailwind CSS<br />
