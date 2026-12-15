@@ -60,7 +60,8 @@ Case studies in product design, UX/UI and design systems.
 </a>
 
 [**Sonic North Studio**](https://sonicnorthstudio.com) · Tailwind CSS<br />
-Independent sound-design brand: visual identity, design system, digital experience and frontend implementation.
+Independent sound-design brand: visual identity, design system, digital experience and frontend implementation.<br />
+Live site: [sonicnorthstudio.com ↗](https://sonicnorthstudio.com) &nbsp;·&nbsp; Design system: [sonic-north-design-system ↗](https://github.com/zwelfelf/sonic-north-design-system)
 
 <br />
 
