@@ -1,43 +1,53 @@
-<a href="https://csongorfarkas.com">
+<a href="https://csongorfarkas.com/?utm_source=github">
   <img src="./assets/header.png" width="100%" alt="Csongor Farkas — Senior Product Designer" />
 </a>
 
 <br />
 
-I'm a Senior Product Designer with 12+ years of experience shaping digital products, primarily in B2B SaaS.
+I'm a Senior Product Designer with 12+ years in SaaS, mostly complex B2B workflows. I combine product strategy with hands-on design: from discovery and UX research to interaction design, scalable design systems and AI-powered features, built with engineering and product teams.
 
-I work across the entire product lifecycle — from strategy, discovery and UX research to interaction design, scalable design systems and implementation. I combine strategic thinking with hands-on design and a practical understanding of frontend development.
+I also work close to the code, and use it to keep design and implementation in step.
+
+→ **Portfolio and case studies: [csongorfarkas.com](https://csongorfarkas.com/?utm_source=github)**
 
 <br />
 
 ## What I do
 
-**Product Design**<br />
-Strategy, discovery, UX research and interaction design.
+**Product design for complex B2B SaaS**<br />
+Strategy, discovery, UX research and end-to-end product design for data-heavy, workflow-driven products.
 
-**UX/UI**<br />
-Clear, intuitive and considered digital experiences.
+**AI-powered features**<br />
+Designing AI into real workflows, such as AI recognition of equipment nameplates in a field-documentation app for electricians.
 
-**Design Systems**<br />
-Scalable components, design tokens and cross-platform consistency.
+**Design systems**<br />
+Scalable components, design tokens and consistency across iOS, Android and web.
 
-**AI-powered Experiences**<br />
-Making complex workflows simpler and more useful.
+**Design engineering and prototyping**<br />
+Turning designs into working interfaces with HTML, CSS, Astro, Tailwind CSS, React and Storybook.
 
-**Design Engineering & Prototyping**<br />
-Translating design concepts into working interfaces through HTML, CSS, Astro and Tailwind CSS.
+<br />
+
+## Featured on GitHub
+
+**[sonic-north-connected-poc](https://github.com/zwelfelf/sonic-north-connected-poc)** · React · Storybook · Figma<br />
+A proof of concept connecting a design system, React components and Storybook, with Claude Code as the assistant between them. An automated design check compares a Figma snapshot with the rendered stories and fails on drift.<br />
+Public Storybook: [sonic-north-storybook.pages.dev ↗](https://sonic-north-storybook.pages.dev)
+
+**[sonic-north-design-system](https://github.com/zwelfelf/sonic-north-design-system)** · Astro · Tailwind CSS<br />
+The documented design system behind sonicnorthstudio.com: tokens, typography, components, audio interaction patterns and accessibility, documented from the site's own code.<br />
+Live site: [sonicnorthstudio.com ↗](https://sonicnorthstudio.com)
 
 <br />
 
 ## Selected work
 
-<a href="https://csongorfarkas.com">
+<a href="https://csongorfarkas.com/?utm_source=github">
   <img src="./assets/work-portfolio.png" width="100%" alt="Portfolio: screenshot of csongorfarkas.com, built with Astro" />
 </a>
 
-[**Portfolio**](https://csongorfarkas.com) · Astro<br />
-Personal portfolio — product design, UX/UI and digital experiences.<br />
-[csongorfarkas.com ↗](https://csongorfarkas.com)
+[**Portfolio**](https://csongorfarkas.com/?utm_source=github) · Astro<br />
+Case studies in product design, UX/UI and design systems.
 
 <br />
 
@@ -46,8 +56,7 @@ Personal portfolio — product design, UX/UI and digital experiences.<br />
 </a>
 
 [**Sonic North Studio**](https://sonicnorthstudio.com) · Tailwind CSS<br />
-Independent sound-design brand — visual identity, digital experience and frontend implementation.<br />
-Live site: [sonicnorthstudio.com ↗](https://sonicnorthstudio.com) &nbsp;·&nbsp; Design system: [sonic-north-design-system ↗](https://github.com/zwelfelf/sonic-north-design-system)
+Independent sound-design brand: visual identity, design system, digital experience and frontend implementation.
 
 <br />
 
@@ -55,9 +64,9 @@ Live site: [sonicnorthstudio.com ↗](https://sonicnorthstudio.com) &nbsp;·&nbs
 
 <table>
   <tr><td><b>Design</b></td><td>Figma · FigJam · Tokens Studio · Adobe Creative Cloud</td></tr>
-  <tr><td><b>Frontend</b></td><td>HTML · CSS · Astro · Tailwind CSS</td></tr>
+  <tr><td><b>Frontend</b></td><td>HTML · CSS · Astro · Tailwind CSS · React</td></tr>
   <tr><td><b>Collaboration</b></td><td>Storybook · Git · GitHub · Jira</td></tr>
-  <tr><td><b>AI</b></td><td>Claude · ChatGPT</td></tr>
+  <tr><td><b>AI</b></td><td>Claude · Claude Code · ChatGPT</td></tr>
 </table>
 
 <br />
@@ -66,4 +75,4 @@ Live site: [sonicnorthstudio.com ↗](https://sonicnorthstudio.com) &nbsp;·&nbs
 
 Open to connecting with people building thoughtful digital products and solving interesting design challenges.
 
-[Portfolio ↗](https://csongorfarkas.com) &nbsp;·&nbsp; [LinkedIn ↗](https://www.linkedin.com/in/csongor-farkas/)
+[Portfolio ↗](https://csongorfarkas.com/?utm_source=github) &nbsp;·&nbsp; [LinkedIn ↗](https://www.linkedin.com/in/csongor-farkas/)
